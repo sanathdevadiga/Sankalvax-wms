@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custombodycustomfield scriptid="custbody_qc_header_ref">
+    <label>QC Header Reference</label>
+    <description>Links this Item Receipt to its Quality Check Header record</description>
+    <fieldtype>SELECT</fieldtype>
+    <selectrecordtype>[scriptid=customrecord_qc_header]</selectrecordtype>
+    <appliestotransaction>ITEMRECEIPT</appliestotransaction>
+    <displaytype>NORMAL</displaytype>
+    <displayheight>1</displayheight>
+    <displaywidth>200</displaywidth>
+    <isformula>false</isformula>
+    <ismandatory>false</ismandatory>
+    <storevalue>true</storevalue>
+    <showinlist>true</showinlist>
+</custombodycustomfield>

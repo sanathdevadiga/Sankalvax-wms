@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapreducescript scriptid="customscript_wms_reverse_pick_mr">
+    <name>WMS - Reverse Pick M/R</name>
+    <scriptfile>[/SuiteScripts/WMS/wms_reverse_pick_mr.js]</scriptfile>
+    <notifyowner>false</notifyowner>
+    <status>RELEASED</status>
+    <isinactive>false</isinactive>
+    <scriptparameters>
+        <scriptparameter scriptid="custscript_wrp_if_id">
+            <label>IF Internal ID</label>
+            <description>Internal ID of the Item Fulfillment to reverse</description>
+            <type>TEXT</type>
+            <ismandatory>true</ismandatory>
+        </scriptparameter>
+    </scriptparameters>
+    <scriptdeployments>
+        <scriptdeployment scriptid="customdeploy_wms_reverse_pick_mr">
+            <title>WMS Reverse Pick M/R</title>
+            <isdeployed>true</isdeployed>
+            <status>RELEASED</status>
+            <loglevel>DEBUG</loglevel>
+            <queueallstagesalisolatedprocesses>false</queueallstagesalisolatedprocesses>
+        </scriptdeployment>
+    </scriptdeployments>
+</mapreducescript>

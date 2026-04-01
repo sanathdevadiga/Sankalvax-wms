@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customrecordtype scriptid="customrecord_qc_header">
+    <recordname>Quality Check Header</recordname>
+    <includename>true</includename>
+    <showid>true</showid>
+    <shownotes>true</shownotes>
+    <allowattachments>true</allowattachments>
+    <allowinlinedeleting>false</allowinlinedeleting>
+    <allowinlineinsert>false</allowinlineinsert>
+    <allowquicksearch>true</allowquicksearch>
+    <isinactive>false</isinactive>
+    <numberingprefix>QC-</numberingprefix>
+    <numberingmindigits>5</numberingmindigits>
+    <numberinginit>1</numberinginit>
+
+    <customrecordcustomfields>
+        <!-- Transaction References -->
+        <customrecordcustomfield scriptid="custrecord_qch_item_receipt">
+            <label>Item Receipt</label>
+            <fieldtype>SELECT</fieldtype>
+            <selectrecordtype>-6</selectrecordtype>
+            <ismandatory>true</ismandatory>
+            <description>Source Item Receipt</description>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_po">
+            <label>Purchase Order</label>
+            <fieldtype>SELECT</fieldtype>
+            <selectrecordtype>-30</selectrecordtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_vendor">
+            <label>Vendor</label>
+            <fieldtype>SELECT</fieldtype>
+            <selectrecordtype>-3</selectrecordtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <!-- Inspection Details -->
+        <customrecordcustomfield scriptid="custrecord_qch_inspector">
+            <label>Inspector</label>
+            <fieldtype>SELECT</fieldtype>
+            <selectrecordtype>-4</selectrecordtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_inspection_date">
+            <label>Inspection Date</label>
+            <fieldtype>DATE</fieldtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_start_time">
+            <label>Start Time</label>
+            <fieldtype>DATETIMETZ</fieldtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_end_time">
+            <label>End Time</label>
+            <fieldtype>DATETIMETZ</fieldtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <!-- Status Fields -->
+        <customrecordcustomfield scriptid="custrecord_qch_status">
+            <label>Status</label>
+            <fieldtype>SELECT</fieldtype>
+            <ismandatory>true</ismandatory>
+            <customrecordcustomfieldoptions>
+                <customrecordcustomfieldoption>
+                    <value>Pending</value>
+                    <isdefault>true</isdefault>
+                </customrecordcustomfieldoption>
+                <customrecordcustomfieldoption>
+                    <value>In Progress</value>
+                </customrecordcustomfieldoption>
+                <customrecordcustomfieldoption>
+                    <value>Completed</value>
+                </customrecordcustomfieldoption>
+                <customrecordcustomfieldoption>
+                    <value>On Hold</value>
+                </customrecordcustomfieldoption>
+            </customrecordcustomfieldoptions>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_overall_result">
+            <label>Overall Result</label>
+            <fieldtype>SELECT</fieldtype>
+            <ismandatory>false</ismandatory>
+            <customrecordcustomfieldoptions>
+                <customrecordcustomfieldoption>
+                    <value>Pass</value>
+                </customrecordcustomfieldoption>
+                <customrecordcustomfieldoption>
+                    <value>Fail</value>
+                </customrecordcustomfieldoption>
+                <customrecordcustomfieldoption>
+                    <value>Partial</value>
+                </customrecordcustomfieldoption>
+            </customrecordcustomfieldoptions>
+        </customrecordcustomfield>
+
+        <!-- Counts -->
+        <customrecordcustomfield scriptid="custrecord_qch_total_lines">
+            <label>Total Lines</label>
+            <fieldtype>INTEGER</fieldtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_passed_lines">
+            <label>Passed Lines</label>
+            <fieldtype>INTEGER</fieldtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_failed_lines">
+            <label>Failed Lines</label>
+            <fieldtype>INTEGER</fieldtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+
+        <customrecordcustomfield scriptid="custrecord_qch_current_line">
+            <label>Current Line (Progress)</label>
+            <fieldtype>INTEGER</fieldtype>
+            <ismandatory>false</ismandatory>
+            <description>Tracks which line is being inspected</description>
+        </customrecordcustomfield>
+
+        <!-- Notes -->
+        <customrecordcustomfield scriptid="custrecord_qch_remarks">
+            <label>Remarks</label>
+            <fieldtype>TEXTAREA</fieldtype>
+            <ismandatory>false</ismandatory>
+        </customrecordcustomfield>
+    </customrecordcustomfields>
+</customrecordtype>

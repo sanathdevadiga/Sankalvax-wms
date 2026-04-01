@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapreducescript scriptid="customscript_wms_assign_mr">
+    <name>WMS - Picker Assignment M/R</name>
+    <scriptfile>[/SuiteScripts/WMS/wms_assign_mr.js]</scriptfile>
+    <notifyowner>false</notifyowner>
+    <status>RELEASED</status>
+    <isinactive>false</isinactive>
+    <scriptparameters>
+        <scriptparameter scriptid="custscript_wms_assign_data">
+            <label>Assignment Data</label>
+            <description>JSON object with assignTo (employee ID) and taskIds (array of pick task IDs)</description>
+            <fieldtype>TEXTAREA</fieldtype>
+            <ismandatory>true</ismandatory>
+        </scriptparameter>
+    </scriptparameters>
+    <scriptdeployments>
+        <scriptdeployment scriptid="customdeploy_wms_assign_mr">
+            <title>WMS Picker Assignment M/R</title>
+            <isdeployed>true</isdeployed>
+            <status>RELEASED</status>
+            <loglevel>DEBUG</loglevel>
+            <queueallstagesalisolatedprocesses>false</queueallstagesalisolatedprocesses>
+        </scriptdeployment>
+    </scriptdeployments>
+</mapreducescript>

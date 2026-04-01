@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapreducescript scriptid="customscript_wms_wave_mr">
+    <name>WMS - Wave Creation M/R</name>
+    <scriptfile>[/SuiteScripts/WMS/wms_wave_mr.js]</scriptfile>
+    <notifyowner>false</notifyowner>
+    <status>RELEASED</status>
+    <isinactive>false</isinactive>
+    <scriptparameters>
+        <scriptparameter scriptid="custscript_wms_wave_batch_id">
+            <label>Batch ID</label>
+            <description>ID of the batch to create pick tasks for</description>
+            <selectrecordtype>[customrecord_wms_pick_batch]</selectrecordtype>
+            <ismandatory>true</ismandatory>
+        </scriptparameter>
+    </scriptparameters>
+    <scriptdeployments>
+        <scriptdeployment scriptid="customdeploy_wms_wave_mr">
+            <title>WMS Wave Creation M/R</title>
+            <isdeployed>true</isdeployed>
+            <status>RELEASED</status>
+            <loglevel>DEBUG</loglevel>
+            <queueallstagesalisolatedprocesses>false</queueallstagesalisolatedprocesses>
+        </scriptdeployment>
+    </scriptdeployments>
+</mapreducescript>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suitelet scriptid="customscript_wms_suitelet">
+    <name>WMS - Warehouse Management Suitelet</name>
+    <scriptfile>[/SuiteScripts/WMS/wms_suitelet.js]</scriptfile>
+    <notifyowner>false</notifyowner>
+    <status>RELEASED</status>
+    <isinactive>false</isinactive>
+    <scriptdeployments>
+        <scriptdeployment scriptid="customdeploy_wms_suitelet">
+            <title>WMS Suitelet</title>
+            <isdeployed>true</isdeployed>
+            <status>RELEASED</status>
+            <loglevel>DEBUG</loglevel>
+            <allroles>true</allroles>
+        </scriptdeployment>
+    </scriptdeployments>
+</suitelet>

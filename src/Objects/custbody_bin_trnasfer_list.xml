@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custombodyfield scriptid="custbody_bin_trnasfer_list">
+    <label>Bin Transfer List</label>
+    <description>List of Bin Transfer records created for this Item Receipt</description>
+    <fieldtype>MULTISELECT</fieldtype>
+    <selectrecordtype>-26</selectrecordtype>
+    <ismandatory>false</ismandatory>
+    <displaytype>NORMAL</displaytype>
+    <showhierarchy>false</showhierarchy>
+    <appliestoitemreceipt>true</appliestoitemreceipt>
+</custombodyfield>
